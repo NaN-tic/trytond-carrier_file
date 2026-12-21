@@ -3,7 +3,7 @@
      copyright notices and license terms. -->
 <data>
     <xpath
-        expr="/form/field[@name='carrier_cost_method']"
+        expr="/form//field[@name='carrier_cost_method']"
         position="after">
         <label name="format" />
         <field name="format" />
