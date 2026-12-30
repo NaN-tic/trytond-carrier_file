@@ -57,3 +57,7 @@ msgstr "Cancelar"
 msgctxt "wizard_button:carrier.file.wizard,start,generate:"
 msgid "Generate Files"
 msgstr "Generar ficheros"
+
+msgctxt "model:carrier.file.wizard.start,string:"
+msgid "Carrier File Wizard Start"
+msgstr "Inicio de la generación de archivos del transportista"
